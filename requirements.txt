@@ -1,0 +1,5 @@
+numpy
+matplotlib
+gymnasium[classic-control]
+notebook
+ipykernel
